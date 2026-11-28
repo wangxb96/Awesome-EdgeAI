@@ -259,6 +259,7 @@ The [benchmark protocol](survey/benchmark_protocol.md) specifies future logs, gr
 - [How Far Are We From On-Device VLM Inference? A Measurement Study on Edge NPUs](https://arxiv.org/abs/2610.40039) (arXiv 2026) — VLM execution and edge-NPU workload differences.
 - [How Fast Can I Run My VLA? Demystifying VLA Inference Performance with VLA-Perf](https://arxiv.org/abs/2602.18397) (arXiv 2026) — VLA inference performance across execution stages.
 - [VLA-HWBench: Where the Time Goes When VLA Models Run on Edge Hardware](https://arxiv.org/abs/2610.34717) (arXiv 2026) — VLA hardware pipeline breakdowns.
+- [Neykosa phone-llamacpp-bench](https://huggingface.co/datasets/neykosa/phone-llamacpp-bench) (Hugging Face dataset) — On one Galaxy A05s (Snapdragon 680, 4 GB RAM) in Firebase Test Lab (FTL), llama.cpp token generation (tg64) with a task-tuned Qwen3-0.6B Q6_K ran at 14.82 tok/s with zero prior tokens and 11.02 tok/s with 768 prior tokens. Network state not controlled; energy and answer quality not measured.
 
 Benchmarks: [MLPerf Inference](https://github.com/mlcommons/inference), [MLPerf Tiny](https://github.com/mlcommons/tiny). Record the suite version, task, data split, precision, runtime, memory, thermal state, power scope and independent repetition unit. Use matched deployment studies to compare model choices for a target workload.
 
